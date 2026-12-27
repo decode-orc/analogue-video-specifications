@@ -104,6 +104,21 @@ GitHub Actions publishes the site to GitHub Pages on pushes to the `main` branch
 - [BBC RD 1986/1 - Experiments with digitally mastered LaserVision optical discs](docs/laserdisc/BBC-Experiments_with_digitally_mastered_laservision_optical_discs-1986-01/BBC-Experiments_with_digitally_mastered_laservision_optical_discs-1986-01.md)  
 	BBC Research Department report describing experiments in which digital data (an animated BBC 1 logo sequence and pseudo-random test data) was mastered directly onto a LaserVision disc as NRZ pits and replayed on a modified domestic player. Covers the mastering setup, replay equalisation and pre-amplifier modifications, measured packing density, error-burst statistics and Reed-Solomon correction overhead, and estimates achievable data rates (up to ~50 Mbit/s) and capacity (~9 Gbyte per side).
 
+- [Bögels (1976) - System coding parameters, mechanics and electro-mechanics of the reflective video disc player](docs/laserdisc/System-Coding-Parameters-Mechanics-and-Electro-Mechanics-of-the-Reflective-Video-Disc-Player/System-Coding-Parameters-Mechanics-and-Electro-Mechanics-of-the-Reflective-Video-Disc-Player.md)  
+	IEEE Transactions on Consumer Electronics paper from Philips explaining the choice of coding system for the reflective optical video disc. Covers direct FM encoding of composite NTSC video on an 8 MHz carrier with two FM audio carriers at 2.3 MHz and 2.8 MHz, the resulting spectrum, intermodulation and pit-asymmetry products, optical stylus MTF, noise, defocusing and crosstalk, disc surface contamination, and the focus, radial and tangential servo systems.
+
+- [Bouwhuis and Braat (1978) - Video disk player optics](docs/laserdisc/AO-17-13-1993-Video-Disk-Player-Optics/AO-17-13-1993-Video-Disk-Player-Optics.md)  
+	Applied Optics paper describing the readout optics of the Philips VLP player. Covers the relationship between numerical aperture, bandwidth, track density and playing time, the player transfer function, intermodulation, differential readout, alternative track formats, and methods for generating radial tracking and focus error signals.
+
+- [Dil and Wesdorp (1979) - Control of pit geometry on video disks](docs/laserdisc/AO-18-18-3198-Control-of-Pit-Geometry-on-Video-Disks/AO-18-18-3198-Control-of-Pit-Geometry-on-Video-Disks.md)  
+	Applied Optics paper describing optical techniques for measuring pit depth, width and wall slope on video disks throughout mastering and replication. Covers a resist development model, monitoring of diffracted spectral orders during development, and phase depth measurements on silver-coated masters.
+
+- [Heemskerk (1978) - Noise in a video disk system: experiments with an (AlGa)As laser](docs/laserdisc/AO-17-13-2007-Noise-in-a-Video-Disk-System/AO-17-13-2007-Noise-in-a-Video-Disk-System.md)  
+	Applied Optics paper investigating the noise sources in optical video disk readout. Compares light source, disk and receiver noise at different light levels, and demonstrates playback using an AlGaAs diode laser in place of the usual He-Ne laser, including self-coupled optical feedback detection.
+
+- [Hopkins (1979) - Diffraction theory of laser read-out systems for optical video discs](docs/laserdisc/JOSA-69-1-4-Diffraction-Theory-of-Laser-Read-Out-Systems-for-Optical-Video-Discs/JOSA-69-1-4-Diffraction-Theory-of-Laser-Read-Out-Systems-for-Optical-Video-Discs.md)  
+	Journal of the Optical Society of America paper giving a full scalar diffraction analysis of video disc read-out. Derives the fundamental and harmonics of the read-out signal, and treats tracking error, focus error, aberrations, crosstalk between adjacent tracks, and intermodulation between pit-spacing and pit-length modulation frequencies, with numerical results.
+
 - [IEC 60856:1986 - Laservision PAL](docs/laserdisc/IEC-60856-1986-Laservision-PAL/IEC-60856-1986-Laservision-PAL.md)  
 	Base mechanical, optical, and operational specification for prerecorded reflective optical videodiscs in the Laservision system. Covers 50 Hz, 625-line PAL-compatible LaserDisc media.
 
@@ -125,8 +140,20 @@ GitHub Actions publishes the site to GitHub Pages on pushes to the `main` branch
 - [Isailović (1985) - Videodisc and Optical Memory Systems](docs/laserdisc/Videodisc-and-Optical-Memory-Systems/Videodisc-and-Optical-Memory-Systems.md)  
 	Prentice-Hall textbook by Dr. Jordan Isailović covering the theory and technology of videodisc and optical data storage systems. Covers optical and capacitive disc recording and mastering, optical and capacitive pickup playback (including MTF compensation, time-base error and player servo systems), fundamentals of geometrical, wave and Fourier optics, videodisc channel noise and dropout characterization, and optical memories (recording media, antireflection structures and recording codes), with mathematical appendices and a full index.
 
+- [Jacobs (1978) - Laser beam recording of video master disks](docs/laserdisc/AO-17-13-2001-Laser-Beam-Recording-of-Video-Master-Disks/AO-17-13-2001-Laser-Beam-Recording-of-Video-Master-Disks.md)  
+	Applied Optics paper describing real-time mastering of video disks by exposing photoresist with an intensity-modulated laser beam. Covers the exposure and development process, standing waves, the laser beam recorder and its servo systems, substrate and photoresist technology, and test methods for pit geometry and duty cycle.
+
+- [Kenney and Hoogendijk (1974) - Signal processing for a video disc system (VLP)](docs/laserdisc/Signal-Processing-for-a-Video-Disc-System-VLP/Signal-Processing-for-a-Video-Disc-System-VLP.md)  
+	IEEE Transactions on Broadcast and Television Receivers paper describing the early Philips VLP NTSC crossband system, which preceded direct composite FM recording. Covers the recorded spectrum with separate 1.68 MHz colour carrier, pilot and FM audio carriers, record and playback signal processing, dropout correction, time-base colour correction, and the choice of colour carrier frequency.
+
+- [Korpel (1978) - Simplified diffraction theory of the video disk](docs/laserdisc/AO-17-13-2037-Simplified-Diffraction-Theory-of-the-Video-Disk/AO-17-13-2037-Simplified-Diffraction-Theory-of-the-Video-Disk.md)  
+	Applied Optics paper presenting a simplified, semiquantitative diffraction model of video disk readout that needs no computer solution. Covers central aperture and push-pull detection, MTF and pit-depth dependence, defocus, and tracking signals.
+
 - [US 4,485,483 - FM stereophonic system incorporating companding of difference signal](docs/laserdisc/US4485483-2-FM-Stereophonic-System-Incorporating-Companding-of-Difference-Signal/us4485483.md)  
 	Patent describing an FM stereophonic broadcasting system in which the L-R difference signal is compressed and carried on a quadrature-phased subcarrier alongside the conventional difference signal, then complementarily expanded at the receiver. Covers the composite baseband arrangement, transmitter and receiver block diagrams, and the resulting signal-to-noise and coverage improvements, while remaining compatible with existing monophonic and biphonic receivers.
+
+- [Velzel (1978) - Laser beam reading of video records](docs/laserdisc/AO-17-13-2029-Laser-Beam-Reading-of-Video-Records/AO-17-13-2029-Laser-Beam-Reading-of-Video-Records.md)  
+	Applied Optics paper applying the theory of imaging in partially coherent light to VLP disc readout. Derives expressions for the rf signal, modulation transfer, radial tracking signal, duty cycle modulation, intermodulation products, and crosstalk between tracks.
 
 ### Compact Disc
 

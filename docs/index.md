@@ -39,6 +39,11 @@ Use the navigation to browse the available specifications by document family.
 ### LaserDisc and Laservision
 
 - [BBC RD 1986/1 - Experiments with digitally mastered LaserVision optical discs](laserdisc/BBC-Experiments_with_digitally_mastered_laservision_optical_discs-1986-01/BBC-Experiments_with_digitally_mastered_laservision_optical_discs-1986-01.md)
+- [Bögels (1976) - System coding parameters, mechanics and electro-mechanics of the reflective video disc player](laserdisc/System-Coding-Parameters-Mechanics-and-Electro-Mechanics-of-the-Reflective-Video-Disc-Player/System-Coding-Parameters-Mechanics-and-Electro-Mechanics-of-the-Reflective-Video-Disc-Player.md)
+- [Bouwhuis and Braat (1978) - Video disk player optics](laserdisc/AO-17-13-1993-Video-Disk-Player-Optics/AO-17-13-1993-Video-Disk-Player-Optics.md)
+- [Dil and Wesdorp (1979) - Control of pit geometry on video disks](laserdisc/AO-18-18-3198-Control-of-Pit-Geometry-on-Video-Disks/AO-18-18-3198-Control-of-Pit-Geometry-on-Video-Disks.md)
+- [Heemskerk (1978) - Noise in a video disk system: experiments with an (AlGa)As laser](laserdisc/AO-17-13-2007-Noise-in-a-Video-Disk-System/AO-17-13-2007-Noise-in-a-Video-Disk-System.md)
+- [Hopkins (1979) - Diffraction theory of laser read-out systems for optical video discs](laserdisc/JOSA-69-1-4-Diffraction-Theory-of-Laser-Read-Out-Systems-for-Optical-Video-Discs/JOSA-69-1-4-Diffraction-Theory-of-Laser-Read-Out-Systems-for-Optical-Video-Discs.md)
 - [IEC 60856:1986 - Laservision PAL](laserdisc/IEC-60856-1986-Laservision-PAL/IEC-60856-1986-Laservision-PAL.md)
 - [IEC 60856:1986 Amendment 1 - Laservision PAL](laserdisc/IEC-60856-1986-Laservision-PAL-Amendment-1/IEC-60856-1986-Laservision-PAL-Amendment-1.md)
 - [IEC 60856:1986 Amendment 2 - Laservision PAL](laserdisc/IEC-60856-1986-Laservision-PAL-Amendment-2/IEC-60856-1986-Laservision-PAL-Amendment-2.md)
@@ -46,7 +51,11 @@ Use the navigation to browse the available specifications by document family.
 - [IEC 60857:1986 Amendment 1 - Laservision NTSC](laserdisc/IEC-60857-1986-Laservision-NTSC-Amendment-1/IEC-60857-1986-Laservision-NTSC-Amendment-1.md)
 - [IEC 60857:1986 Amendment 2 - Laservision NTSC](laserdisc/IEC-60857-1986-Laservision-NTSC-Amendment-2/IEC-60857-1986-Laservision-NTSC-Amendment-2.md)
 - [Isailović (1985) - Videodisc and Optical Memory Systems](laserdisc/Videodisc-and-Optical-Memory-Systems/Videodisc-and-Optical-Memory-Systems.md)
+- [Jacobs (1978) - Laser beam recording of video master disks](laserdisc/AO-17-13-2001-Laser-Beam-Recording-of-Video-Master-Disks/AO-17-13-2001-Laser-Beam-Recording-of-Video-Master-Disks.md)
+- [Kenney and Hoogendijk (1974) - Signal processing for a video disc system (VLP)](laserdisc/Signal-Processing-for-a-Video-Disc-System-VLP/Signal-Processing-for-a-Video-Disc-System-VLP.md)
+- [Korpel (1978) - Simplified diffraction theory of the video disk](laserdisc/AO-17-13-2037-Simplified-Diffraction-Theory-of-the-Video-Disk/AO-17-13-2037-Simplified-Diffraction-Theory-of-the-Video-Disk.md)
 - [US 4,485,483 - FM stereophonic system incorporating companding of difference signal](laserdisc/US4485483-2-FM-Stereophonic-System-Incorporating-Companding-of-Difference-Signal/us4485483.md)
+- [Velzel (1978) - Laser beam reading of video records](laserdisc/AO-17-13-2029-Laser-Beam-Reading-of-Video-Records/AO-17-13-2029-Laser-Beam-Reading-of-Video-Records.md)
 
 ### Compact Disc
 
